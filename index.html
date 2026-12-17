@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bicis Barrios | Bicis, taller y rollo en San Isidro, Carabanchel</title>
+<meta name="description" content="Tienda y taller de bicis en San Isidro (Carabanchel, Madrid): fixies, BMX, cascos y recambios para la calle.">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="top">
+<a class="logo" href="#inicio"><img src="img/logo.png" alt="Bicis Barrios" width="65" height="56"></a>
+<nav aria-label="Principal"><a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#nosotros">Sobre nosotros</a><a href="#contacto">Contacto</a></nav>
+<div class="acc"><button class="btn cart-btn" id="abrirCarro" type="button" aria-label="Abrir el carrito">Carrito<b id="nCarro">0</b></button><button class="btn" id="login" type="button">Iniciar sesión</button></div>
+</header>
+<main>
+<section class="hero" id="inicio">
+<div>
+<h1>Bicis Barrios</h1>
+<p>Pedalea sin pedir permiso. Bicis, recambios y taller en San Isidro, Carabanchel. Sin postureo y con mucha calle.</p>
+<a class="btn" href="#productos">Ver productos</a> <a class="btn" href="#contacto">Pásate por el taller</a>
+</div>
+<div class="marco"><div class="orbita"><i></i></div><img class="hero-img" src="img/logo.png" alt="Logotipo de Bicis Barrios: una bici y una palmera sobre un sol retro" width="900" height="771"></div>
+<div class="suelo" aria-hidden="true"></div><i class="chispa c1"></i><i class="chispa c2"></i><i class="chispa c3"></i><i class="fugaz"></i>
+</section>
+<div class="cinta" aria-hidden="true"><div><span>Pedalea</span><span>No pidas permiso</span><span>San Isidro</span><span>Carabanchel</span><span>Pedalea</span><span>No pidas permiso</span><span>San Isidro</span><span>Carabanchel</span></div></div>
+<section class="serv" id="servicios">
+<h2>Taller de barrio</h2>
+<ul>
+<li data-id="s-punto" data-n="Puesta a punto completa de bicicleta" data-p="25" data-d="25"><b>Puesta a punto completa</b>Revisión de frenos, cambios y cadena, con engrase. Lista en 24 horas.<em>25 €</em><button class="btn add" type="button">Añadir al pedido</button></li>
+<li data-id="s-camara" data-n="Cambio de cámara de bicicleta (cámara incluida)" data-p="8" data-d="8"><b>Cambio de cámara</b>Cámara nueva montada en el momento, con la cámara incluida.<em>8 €</em><button class="btn add" type="button">Añadir al pedido</button></li>
+<li><b>Montaje de bicicleta fixie a medida</b>Montamos tu fixie pieza a pieza, como la quieras.<em>desde 140 €</em><a class="btn pres" href="#contacto">Pedir presupuesto</a></li>
+</ul>
+</section>
+<section id="productos">
+<h2>Productos</h2>
+<p class="aviso"><span class="off">Inicia sesión y todo baja un 25 %.</span><span class="on">Sesión iniciada: ya ves tus precios de socio.</span></p>
+<div class="chips" role="group" aria-label="Filtrar productos"><button type="button" data-k="todo" aria-pressed="true">Todo</button><button type="button" data-k="piezas" aria-pressed="false">Bici y piezas</button><button type="button" data-k="ropa" aria-pressed="false">Ropa y extras</button><button type="button" data-k="seguridad" aria-pressed="false">Seguridad</button></div>
+<div class="grid">
+<article class="p" data-cat="piezas" data-id="bici" data-n="Bicicleta de carretera Atardecer" data-p="329" data-d="247"><img src="img/bici.jpg" alt="Bicicleta de carretera rosa con un sol retro y una palmera" width="560" height="420" loading="lazy"><h3>Bicicleta de carretera Atardecer</h3><p>Bicicleta de carretera con cuadro de aluminio ligero, manillar de caída y 22 velocidades.</p><p class="pr"><span class="old">329 €</span><span class="dto">247 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="seguridad" data-id="casco" data-n="Casco de ciclismo ventilado Palmera" data-p="59" data-d="44"><img src="img/casco.jpg" alt="Casco de ciclismo rosa y blanco con el logo de Bicis Barrios" width="560" height="420" loading="lazy"><h3>Casco de ciclismo ventilado Palmera</h3><p>Casco de ciclismo con orificios de ventilación, cierre de barbilla y ajuste regulable.</p><p class="pr"><span class="old">59 €</span><span class="dto">44 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="seguridad" data-id="luz" data-n="Luz trasera LED recargable Brasa" data-p="24" data-d="18"><img src="img/luz.jpg" alt="Luz trasera roja con soporte de abrazadera" width="560" height="420" loading="lazy"><h3>Luz trasera LED recargable Brasa</h3><p>Piloto trasero LED con carga USB, tres modos de destello y soporte con abrazadera.</p><p class="pr"><span class="old">24 €</span><span class="dto">18 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="ropa" data-id="maillot" data-n="Maillot de ciclismo de manga corta Meta" data-p="44" data-d="33"><img src="img/maillot.jpg" alt="Maillot de ciclismo negro y rosa con cuadros de meta" width="560" height="420" loading="lazy"><h3>Maillot de ciclismo de manga corta Meta</h3><p>Maillot transpirable con cremallera frontal y estampado de cuadros de meta.</p><p class="pr"><span class="old">44 €</span><span class="dto">33 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="seguridad" data-id="candado" data-n="Candado de cable de acero Serpiente" data-p="28" data-d="21"><img src="img/candado.jpg" alt="Candado de cable de acero enrollado" width="560" height="420" loading="lazy"><h3>Candado de cable de acero Serpiente</h3><p>Candado de cable flexible de acero con cierre de llave, para asegurar cuadro y rueda.</p><p class="pr"><span class="old">28 €</span><span class="dto">21 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="seguridad" data-id="gafas" data-n="Gafas de ciclismo con lente degradada Horizonte" data-p="36" data-d="27"><img src="img/gafas.jpg" alt="Gafas de ciclismo con lente degradada rosa y morada" width="560" height="420" loading="lazy"><h3>Gafas de ciclismo con lente degradada Horizonte</h3><p>Gafas deportivas de una pieza con lente degradada y protección UV.</p><p class="pr"><span class="old">36 €</span><span class="dto">27 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="ropa" data-id="guantes" data-n="Guantes de ciclismo sin dedos" data-p="20" data-d="15"><img src="img/guantes.jpg" alt="Guantes de ciclismo sin dedos, negros y rosas" width="560" height="420" loading="lazy"><h3>Guantes de ciclismo sin dedos</h3><p>Guantes cortos con palma acolchada y cierre de velcro en la muñeca.</p><p class="pr"><span class="old">20 €</span><span class="dto">15 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="ropa" data-id="bidon" data-n="Bidón de agua para bicicleta Chicle" data-p="8" data-d="6"><img src="img/bidon.jpg" alt="Bidón de agua rosa con una palmera" width="560" height="420" loading="lazy"><h3>Bidón de agua para bicicleta Chicle</h3><p>Bidón de plástico de 500 ml con tapón antigoteo, cabe en cualquier portabidón.</p><p class="pr"><span class="old">8 €</span><span class="dto">6 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="piezas" data-id="pedales" data-n="Pedales de plataforma de aluminio" data-p="32" data-d="24"><img src="img/pedales.jpg" alt="Pedales de plataforma morados" width="560" height="420" loading="lazy"><h3>Pedales de plataforma de aluminio</h3><p>Pedales planos de aluminio con pinchos antideslizantes y rosca estándar de 9/16 de pulgada.</p><p class="pr"><span class="old">32 €</span><span class="dto">24 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="piezas" data-id="sillin" data-n="Sillín de bicicleta acolchado Neón" data-p="36" data-d="27"><img src="img/sillin.jpg" alt="Sillín de bicicleta negro con detalles rosas" width="560" height="420" loading="lazy"><h3>Sillín de bicicleta acolchado Neón</h3><p>Sillín cómodo con acolchado y carriles de acero para ajustar la posición.</p><p class="pr"><span class="old">36 €</span><span class="dto">27 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="piezas" data-id="plato" data-n="Juego de plato y bielas de aluminio Rotor" data-p="64" data-d="48"><img src="img/plato.jpg" alt="Plato y biela de bicicleta" width="560" height="420" loading="lazy"><h3>Juego de plato y bielas de aluminio Rotor</h3><p>Plato de 44 dientes con bielas de aluminio de 170 mm.</p><p class="pr"><span class="old">64 €</span><span class="dto">48 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+<article class="p" data-cat="ropa" data-id="gorra" data-n="Gorra de ciclismo con malla trasera Barrio" data-p="24" data-d="18"><img src="img/gorra.jpg" alt="Gorra de ciclismo negra con el logo en rosa" width="560" height="420" loading="lazy"><h3>Gorra de ciclismo con malla trasera Barrio</h3><p>Gorra con visera curva, malla transpirable por detrás y cierre ajustable.</p><p class="pr"><span class="old">24 €</span><span class="dto">18 €</span><i class="tag">-25%</i></p><button class="btn add" type="button">Añadir al carrito</button></article>
+</div>
+</section>
+<section class="nos" id="nosotros">
+<div>
+<h2>Sobre nosotros</h2>
+<p>Nacimos en 2014 en un garaje de San Isidro con tres bicis rotas y mucho cabreo. Hoy somos el taller donde el barrio arregla su bici, monta rutas y le pinta la persiana a todo el que pasa.</p>
+<p>Aquí nadie te vende humo. Te vendemos lo que usaríamos nosotros y te explicamos cómo arreglarlo tú mismo.</p>
+</div>
+<aside class="letrero" id="letrero"><strong>Taller</strong><small>Mira el horario abajo</small></aside>
+</section>
+<section class="cont" id="contacto">
+<form method="post" action="/cgi-bin/contacto.py" accept-charset="UTF-8" id="formu">
+<h2>Contacto</h2>
+<label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" required autocomplete="name">
+<label for="correo">Correo</label><input id="correo" name="correo" type="email" required autocomplete="email">
+<label for="tel">Teléfono (opcional)</label><input id="tel" type="tel" autocomplete="tel">
+<div class="resumen" id="resumen"></div>
+<label for="marca">Texto identificable (opcional)</label>
+<div class="marca"><input id="marca" type="text" placeholder="Ej.: PRUEBA-THUNDERBIRD-01"><button class="vaciar" id="genMarca" type="button">Generar uno</button></div>
+<label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" required></textarea>
+<button class="btn" type="submit">Revisar y enviar</button>
+</form>
+<div class="info">
+<h3>Dónde estamos</h3>
+<p>C/ de la Cadena, 12<br>San Isidro, Carabanchel<br>28025 Madrid</p>
+<h3>Horario</h3>
+<p>Lunes a viernes: 10:00 a 14:00 y 17:00 a 20:30<br>Sábados: 11:00 a 15:00<br>Domingos: cerrado, estamos rodando</p>
+<p>Tel. 91 555 01 28<br>hola@bicisbarrios.example</p>
+</div>
+</section>
+</main>
+<footer>© 2026 Bicis Barrios. San Isidro, Carabanchel (Madrid).</footer>
+<dialog id="carrito" class="cajon" aria-labelledby="carTit">
+<div class="car-top"><h3 id="carTit">Tu carrito</h3><button class="car-x" id="cerrarCarro" type="button" aria-label="Cerrar el carrito">×</button></div>
+<div id="vacio"><p>Tu carrito está vacío. Elige algo con ruedas.</p><a class="btn" id="irProd" href="#productos">Ver productos</a></div>
+<ul id="lista"></ul>
+<div class="car-pie" id="pie"><p id="ahorro"></p><p class="tot">Total <b id="total">0 €</b></p><button class="btn" id="reservar" type="button">Finalizar pedido</button><button class="vaciar" id="vaciar" type="button">Vaciar carrito</button></div>
+</dialog>
+<p id="aviso" role="status"></p>
+<dialog id="confirma" aria-labelledby="cTit"><h3 id="cTit">Revisa tu pedido</h3><p>Este es el texto que llegará a Bicis Barrios. Si está bien, confírmalo.</p><pre id="vista"></pre><button class="btn" id="enviarYa" type="button">Confirmar y enviar</button><button class="btn" id="volver" type="button">Volver</button></dialog>
+<dialog id="dlg">
+<form id="entrar"><h3>Iniciar sesión</h3>
+<label for="u">Usuario</label><input id="u" name="usuario" type="text" autocomplete="off">
+<label for="c">Contraseña</label><input id="c" name="clave" type="password" autocomplete="off">
+<p>Demo: vale cualquier dato.</p>
+<button class="btn" type="submit">Entrar</button><button class="btn" id="cerrar" type="button">Cancelar</button>
+</form>
+</dialog>
+<script>
+const b=document.body,bt=document.getElementById('login'),dl=document.getElementById('dlg');
+bt.addEventListener('click',()=>{if(b.classList.contains('socio')){b.classList.remove('socio');bt.textContent='Iniciar sesión'}else dl.showModal()});
+document.getElementById('entrar').addEventListener('submit',e=>{e.preventDefault();b.classList.add('socio');bt.textContent='Cerrar sesión';dl.close();location.hash='productos'});
+document.getElementById('cerrar').addEventListener('click',()=>dl.close());
+const f=m=>String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),T=[[600,840],[1020,1230]],H=[[],T,T,T,T,T,[[660,900]]],DS=['el domingo','el lunes','el martes','el miércoles','el jueves','el viernes','el sábado'];
+(function(){const n=new Date(),m=n.getHours()*60+n.getMinutes(),el=document.getElementById('letrero'),s=el.firstElementChild,t=el.lastElementChild,a=H[n.getDay()].find(x=>m>=x[0]&&m<x[1]);
+if(a){s.textContent='Abierto';t.textContent='Cerramos a las '+f(a[1]);return}
+el.classList.add('cerrado');s.textContent='Cerrado';
+for(let d=0;d<8;d++){const dd=(n.getDay()+d)%7,x=H[dd].find(x=>d>0||x[0]>m);if(x){t.textContent='Abrimos '+(d==0?'hoy':d==1?'mañana':DS[dd])+' a las '+f(x[0]);return}}})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.replace('pre','enc');io.unobserve(e.target)}}),{threshold:.6});
+document.querySelectorAll('h2').forEach(x=>{x.classList.add('pre');io.observe(x)});
+const bs=document.querySelectorAll('.chips button');
+bs.forEach(c=>c.addEventListener('click',()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x==c));document.querySelectorAll('.p').forEach(p=>p.hidden=c.dataset.k!='todo'&&p.dataset.cat!=c.dataset.k)}));
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.p').forEach(p=>{p.addEventListener('pointermove',e=>{const r=p.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;p.style.setProperty('--ry',(x-.5)*12+'deg');p.style.setProperty('--rx',(.5-y)*12+'deg');p.style.setProperty('--mx',x*100+'%');p.style.setProperty('--my',y*100+'%')});p.addEventListener('pointerleave',()=>{p.style.removeProperty('--rx');p.style.removeProperty('--ry')})});
+const eur=v=>v.toLocaleString('es-ES')+' €',$=i=>document.getElementById(i),PR={},LS='bb-carro',dc=$('carrito'),fm=$('formu'),ta=$('mensaje');
+document.querySelectorAll('[data-id]').forEach(p=>{const im=p.querySelector('img');PR[p.dataset.id]={n:p.dataset.n,p:+p.dataset.p,d:+p.dataset.d,s:(im||document.querySelector('.logo img')).getAttribute('src'),l:!im}});
+let C={},tm;try{C=JSON.parse(localStorage.getItem(LS))||{}}catch(e){}
+const guarda=()=>{try{localStorage.setItem(LS,JSON.stringify(C))}catch(e){}};
+function calc(){let n=0,t=0,a=0;const s=b.classList.contains('socio');for(const i in C){const x=PR[i];if(!x)continue;n+=C[i];t+=C[i]*(s?x.d:x.p);a+=C[i]*(x.p-x.d)}return{n,t,a,s}}
+function pinta(){const{n,t,a,s}=calc(),L=$('lista');
+L.innerHTML=Object.keys(C).filter(i=>PR[i]).map(i=>{const x=PR[i];return `<li><img class="${x.l?'lg':''}" src="${x.s}" alt="" width="64" height="48"><div><b>${x.n}</b><span>${eur(s?x.d:x.p)}</span></div><div class="q"><button type="button" data-a="-" data-i="${i}" aria-label="Quitar una unidad de ${x.n}">−</button><output>${C[i]}</output><button type="button" data-a="+" data-i="${i}" aria-label="Añadir una unidad de ${x.n}">+</button></div><button class="quita" type="button" data-a="x" data-i="${i}" aria-label="Eliminar ${x.n}">×</button></li>`}).join('');
+$('nCarro').textContent=n;ta.required=!n;$('resumen').innerHTML=n?'<b>Tu pedido</b><ul>'+Object.keys(C).filter(i=>PR[i]).map(i=>'<li>'+C[i]+' x '+PR[i].n+'</li>').join('')+'</ul><p>Total: <b>'+eur(t)+'</b></p>':'<p>Aún no has elegido productos. Puedes escribirnos igualmente.</p>';$('vacio').hidden=n>0;L.hidden=!n;$('pie').hidden=!n;$('total').textContent=eur(t);
+$('ahorro').textContent=s?'Precio de socio aplicado: te ahorras '+eur(a):'Si inicias sesión te ahorras '+eur(a)}
+$('lista').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const i=t.dataset.i,a=t.dataset.a;if(a=='+')C[i]=Math.min(9,C[i]+1);else if(a=='-'){if(--C[i]<1)delete C[i]}else delete C[i];guarda();pinta()});
+document.querySelectorAll('.add').forEach(ad=>ad.addEventListener('click',()=>{const p=ad.closest('[data-id]'),i=p.dataset.id,nb=$('nCarro'),av=$('aviso');C[i]=Math.min(9,(C[i]||0)+1);guarda();pinta();nb.classList.remove('bump');void nb.offsetWidth;nb.classList.add('bump');av.textContent='Añadido: '+p.dataset.n;av.classList.add('v');clearTimeout(tm);tm=setTimeout(()=>av.classList.remove('v'),1800)}));
+$('abrirCarro').addEventListener('click',()=>dc.showModal());
+$('cerrarCarro').addEventListener('click',()=>dc.close());
+$('irProd').addEventListener('click',()=>dc.close());
+dc.addEventListener('click',e=>{if(e.target==dc)dc.close()});
+$('vaciar').addEventListener('click',()=>{C={};guarda();pinta()});
+new MutationObserver(pinta).observe(b,{attributes:true,attributeFilter:['class']});
+const cf=$('confirma'),tk=()=>{const d=new Date(),p=x=>String(x).padStart(2,'0'),a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let r='';for(let i=0;i<4;i++)r+=a[Math.floor(Math.random()*a.length)];return 'BB-'+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'-'+p(d.getHours())+p(d.getMinutes())+p(d.getSeconds())+'-'+r};
+function redacta(num,libre){const{n,t,a,s}=calc(),d=new Date(),p=x=>String(x).padStart(2,'0'),v=i=>$(i).value.trim(),
+li=Object.keys(C).filter(i=>PR[i]).map(i=>{const x=PR[i],u=s?x.d:x.p;return ' - '+C[i]+' x '+x.n+' ('+eur(u)+' cada uno) = '+eur(u*C[i])});
+return [n?'GRACIAS POR COMPRAR CON NOSOTROS - PEDIDO CONFIRMADO':'GRACIAS POR ESCRIBIR A BICIS BARRIOS','Bicis Barrios, San Isidro, Carabanchel (Madrid)','',
+'TICKET: '+num,'FECHA: '+p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear()+' '+p(d.getHours())+':'+p(d.getMinutes()),'TEXTO IDENTIFICABLE: '+(v('marca')||'(sin texto)'),'',
+'DATOS DE CONTACTO','Nombre: '+v('nombre'),'Correo: '+v('correo'),'Teléfono: '+(v('tel')||'(no indicado)'),'','PEDIDO',
+...(n?li.concat(['',s?'Tarifa: precios de socio (ahorro '+eur(a)+')':'Tarifa: precios normales','TOTAL: '+eur(t),'Entrega: reserva para recoger y pagar en tienda.']):['(sin productos ni servicios: consulta general)']),'','MENSAJE DEL CLIENTE',libre||'(sin mensaje)'].join('\n')}
+let ok=false;
+fm.addEventListener('submit',e=>{if(ok)return;e.preventDefault();$('vista').textContent=redacta(tk(),ta.value.trim());cf.showModal()});
+$('enviarYa').addEventListener('click',()=>{ta.dataset.o=ta.value;ta.value=$('vista').textContent;ok=true;C={};guarda();cf.close();fm.submit()});
+$('volver').addEventListener('click',()=>cf.close());
+$('genMarca').addEventListener('click',()=>{$('marca').value='PRUEBA-'+tk().slice(3)});
+$('reservar').addEventListener('click',()=>{if(!calc().n)return;dc.close();location.hash='contacto';setTimeout(()=>{const f=document.activeElement;if(!f||f==document.body||f.id=='reservar')$('nombre').focus({preventScroll:true})},400)});
+addEventListener('pageshow',()=>{if(ta.dataset.o!==undefined){ta.value=ta.dataset.o;delete ta.dataset.o}ok=false});
+pinta();
+</script>
+<div style="position:fixed;bottom:18px;right:18px;z-index:999;"><a href="/tienda.html" style="background:#f97316;color:#fff;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;font-family:sans-serif;box-shadow:0 4px 14px rgba(0,0,0,0.35);">Tienda y Mi Cuenta</a></div>
+</body>
+</html>
